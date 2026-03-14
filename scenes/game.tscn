@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://yicge48108e0"]
+
+[ext_resource type="PackedScene" uid="uid://coar0w52ewb50" path="res://scenes/world.tscn" id="2_yqjtg"]
+
+[node name="Game" type="Node"]
+
+[node name="world" parent="." instance=ExtResource("2_yqjtg")]

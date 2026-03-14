@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://coar0w52ewb50"]
+
+[ext_resource type="Script" uid="uid://7y2vp5jivm4g" path="res://scripts/world.gd" id="1_qfnet"]
+[ext_resource type="Script" uid="uid://n64iyvksexxd" path="res://scripts/network/socket_client.gd" id="7_i7141"]
+
+[node name="world" type="Node2D"]
+script = ExtResource("1_qfnet")
+
+[node name="socketClient" type="Node" parent="."]
+script = ExtResource("7_i7141")
