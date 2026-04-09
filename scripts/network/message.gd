@@ -10,6 +10,13 @@ const PLAYER_MOVEMENT  := "player:movement"
 const WORLD_STATE      := "world:state"
 const TYPE_ERROR       := "error"
 
+# Group lifecycle
+const GROUP_CREATE     := "group:create"
+const GROUP_JOIN       := "group:join"
+const GROUP_LEAVE      := "group:leave"
+const GROUP_DELETE     := "group:delete"
+const GROUP_UPDATE     := "group:update"
+
 
 # =========================
 # Core Message Builder

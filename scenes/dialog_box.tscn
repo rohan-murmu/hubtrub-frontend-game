@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bwhklarcp2a2p"]
+
+[ext_resource type="Script" uid="uid://c6cqw3r1awklp" path="res://scripts/dialog_box.gd" id="1_xvd2c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k1dcv"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[node name="DialogBox" type="Control" unique_id=656368154]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 21.0
+offset_bottom = 11.0
+script = ExtResource("1_xvd2c")
+
+[node name="Panel" type="Panel" parent="." unique_id=1668650669]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_k1dcv")
+
+[node name="Label" type="Label" parent="Panel" unique_id=367444920]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = -13.0
+offset_right = 1.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

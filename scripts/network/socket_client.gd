@@ -4,6 +4,9 @@ signal player_joined(id, pos, is_self)
 signal player_state(id, x, y, dir, is_moving)
 signal player_left(id)
 signal world_state_received(world_data)
+signal group_updated(group_data)
+signal group_deleted(group_id)
+signal group_leave_received(group_id, client_id)
 
 var ws := WebSocketPeer.new()
 var connected := false
@@ -63,6 +66,18 @@ func _process(_delta):
 
 			Message.WORLD_STATE:
 				emit_signal("world_state_received", payload)
+
+			Message.GROUP_UPDATE:
+				emit_signal("group_updated", payload)
+
+			Message.GROUP_DELETE:
+				var group_id = payload.get("groupId", "")
+				emit_signal("group_deleted", group_id)
+
+			Message.GROUP_LEAVE:
+				var group_id = payload.get("groupId", "")
+				var client_id = payload.get("clientId", "")
+				emit_signal("group_leave_received", group_id, client_id)
 
 			Message.TYPE_ERROR:
 				push_error(payload.get("message", "Unknown error"))

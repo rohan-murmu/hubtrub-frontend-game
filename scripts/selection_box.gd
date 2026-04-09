@@ -1,8 +1,8 @@
 extends Node2D
 
 @export var size: Vector2 = Vector2(32, 32)
-@export var color: Color = Color.BLACK
-@export var border_width: float = 3.0
+@export var color: Color = Color("#090319")
+@export var border_width: float = 2.5
 @export var corner_length: float = 8.0
 
 func _ready():
